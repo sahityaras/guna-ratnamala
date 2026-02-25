@@ -1,0 +1,242 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta content="20260225162851" name="dtb:uid"/>
+    <meta content="0" name="dtb:depth"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>गुण रत्नमाला</text>
+  </docTitle>
+  <navMap>
+    <navPoint id="chapter_0">
+      <navLabel>
+        <text>आवरण पृष्ठ</text>
+      </navLabel>
+      <content src="text/coverpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_1">
+      <navLabel>
+        <text>शीर्षक पृष्ठ</text>
+      </navLabel>
+      <content src="text/titlepage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_2">
+      <navLabel>
+        <text>प्रतिलिपि अधिकार पृष्ठ</text>
+      </navLabel>
+      <content src="text/copyrightpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_3">
+      <navLabel>
+        <text>विषयसूची</text>
+      </navLabel>
+      <content src="text/tocpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_4">
+      <navLabel>
+        <text>चर्पट मञ्जरी</text>
+      </navLabel>
+      <content src="text/charpata-manjari.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_5">
+      <navLabel>
+        <text>दशावतार स्तुति</text>
+      </navLabel>
+      <content src="text/dashavatara-stuti.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_6">
+      <navLabel>
+        <text>मनुष्य–जन्म</text>
+      </navLabel>
+      <content src="text/manushya-janma.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_7">
+      <navLabel>
+        <text>आलस्यका दोष</text>
+      </navLabel>
+      <content src="text/alasyaka-dosha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_8">
+      <navLabel>
+        <text>प्रश्न–उत्तर</text>
+      </navLabel>
+      <content src="text/prashna-uttara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_9">
+      <navLabel>
+        <text>सत्पुरुषका गुण</text>
+      </navLabel>
+      <content src="text/satpurushaka-guna.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_10">
+      <navLabel>
+        <text>तेजिलो हुन सिक !</text>
+      </navLabel>
+      <content src="text/tejilo-huna-sika.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_11">
+      <navLabel>
+        <text>उद्योगी बन !</text>
+      </navLabel>
+      <content src="text/udyogi-bana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_12">
+      <navLabel>
+        <text>धर्म गर !</text>
+      </navLabel>
+      <content src="text/dharma-gara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_13">
+      <navLabel>
+        <text>धर्मको फल</text>
+      </navLabel>
+      <content src="text/dharmako-phala.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_14">
+      <navLabel>
+        <text>सत्यवादी बन</text>
+      </navLabel>
+      <content src="text/satyavadi-bana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_15">
+      <navLabel>
+        <text>प्रतिज्ञा पाल !</text>
+      </navLabel>
+      <content src="text/pratigya-pala.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_16">
+      <navLabel>
+        <text>दुःखीको उपकार गर</text>
+      </navLabel>
+      <content src="text/duhkhiko-upakara-gara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_17">
+      <navLabel>
+        <text>न्यायले धन बढाऊ !</text>
+      </navLabel>
+      <content src="text/nyayale-dhana-badhau.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_18">
+      <navLabel>
+        <text>धनको सती</text>
+      </navLabel>
+      <content src="text/dhanako-sati.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_19">
+      <navLabel>
+        <text>उद्योग सिद्ध नभएमा सन्तोष मान</text>
+      </navLabel>
+      <content src="text/udyoga-siddha-nabhaema-santosha-mana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_20">
+      <navLabel>
+        <text>मूर्खलाई रिझाउन सकिँदैन</text>
+      </navLabel>
+      <content src="text/murkhalai-rijhauna-sakidaina.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_21">
+      <navLabel>
+        <text>पश्चात्ताप ! (पछुतो)</text>
+      </navLabel>
+      <content src="text/pashchattapa-pachuto.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_22">
+      <navLabel>
+        <text>तत्त्व विचार</text>
+      </navLabel>
+      <content src="text/tattva-vichara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_23">
+      <navLabel>
+        <text>हाम्रो शरीर कस्तो हो ?</text>
+      </navLabel>
+      <content src="text/hamro-sharira-kasto-ho.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_24">
+      <navLabel>
+        <text>विषय विचार</text>
+      </navLabel>
+      <content src="text/vishaya-vichara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_25">
+      <navLabel>
+        <text>नाता पक्ष</text>
+      </navLabel>
+      <content src="text/nata-paksha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_26">
+      <navLabel>
+        <text>इष्टमित्र</text>
+      </navLabel>
+      <content src="text/ishtamitra.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_27">
+      <navLabel>
+        <text>धनदौलत</text>
+      </navLabel>
+      <content src="text/dhanadaulata.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_28">
+      <navLabel>
+        <text>मनको दुर्गति</text>
+      </navLabel>
+      <content src="text/manako-durgati.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_29">
+      <navLabel>
+        <text>विषय पन्साउने उपाय</text>
+      </navLabel>
+      <content src="text/vishaya-pansaune-upaya.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_30">
+      <navLabel>
+        <text>इन्द्रिय वश गर्ने उपाय</text>
+      </navLabel>
+      <content src="text/indriya-vasha-garne-upaya.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_31">
+      <navLabel>
+        <text>मन रोक्ने उपाय</text>
+      </navLabel>
+      <content src="text/mana-rokne-upaya.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_32">
+      <navLabel>
+        <text>वैराग्य वा सन्तोष</text>
+      </navLabel>
+      <content src="text/vairagya-va-santosha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_33">
+      <navLabel>
+        <text>चित्त–शुद्धि</text>
+      </navLabel>
+      <content src="text/chitta-shuddhi.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_34">
+      <navLabel>
+        <text>श्रीकृष्णचन्द्रको भक्ति गर्ने विधि</text>
+      </navLabel>
+      <content src="text/shrikrrishnachandrako-bhakti-garne-vidhi.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_35">
+      <navLabel>
+        <text>श्रीरामचरित्र</text>
+      </navLabel>
+      <content src="text/shriramacharitra.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_36">
+      <navLabel>
+        <text>मातृ वियोग</text>
+      </navLabel>
+      <content src="text/matrri-viyoga.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_37">
+      <navLabel>
+        <text>अष्टोत्तरशतः नामावलिः</text>
+      </navLabel>
+      <content src="text/ashtottarashatah-namavalih.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>
